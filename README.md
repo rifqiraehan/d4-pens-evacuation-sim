@@ -1,6 +1,6 @@
 # Simulasi Evakuasi Gedung D4 PENS
 
-Repositori terpisah yang berfokus pada **kode inti simulasi & visualisasi**: aplikasi web animasi agen dan *notebook* Jupyter alur lengkap model v4 (berbasis agen dengan jaringan antrean FIFO berkapasitas metode hidraulik SFPE dan 30 replikasi Monte Carlo).
+Repositori simulasi dan visualisasi evakuasi Gedung D4 PENS yang mencakup **aplikasi web animasi agen** serta ***notebook* Jupyter** alur lengkap model v4 (berbasis agen dengan jaringan antrean FIFO berkapasitas metode hidraulik SFPE dan 30 replikasi Monte Carlo).
 
 ## Ringkasan Proyek
 
