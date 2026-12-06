@@ -1,0 +1,11 @@
+== Sensitivitas v4 (kstair_p20): K_STAIR=1.392, V_STAIR=1.192 m/s, PRE_MEAN=33.0 s, 30 replikasi ==
+kapasitas tangga (orang/s): {'Barat': 1.37, 'Timur': 1.37, 'Selatan': 1.6}
+skenario | total (s) +-CI | rata2 per orang (s) | rata2 antre/orang (s) | selisih vs K2.S1 (s)
+K2.S1    |   468 +- 1.8 |  253.6 |  153.9 |    +0.0 +-0.0
+K2.S2    |   435 +- 4.6 |  228.0 |  124.4 |   -32.9 +-4.9
+K2.S3    |   346 +- 4.4 |  194.7 |   86.8 |  -121.6 +-4.8
+K1.S3    |   362 +- 3.2 |  206.8 |   90.4 |  -106.3 +-3.7
+K3.S3    |   322 +- 1.5 |  187.9 |   83.7 |  -145.4 +-2.4
+K2.S1 beban tangga: {'Barat': 548, 'Timur': 426, 'Selatan': 0}
+K2.S2 beban tangga: {'Barat': 457, 'Timur': 426, 'Selatan': 91}
+K2.S3 beban tangga: {'Barat': 335, 'Timur': 304, 'Selatan': 335}

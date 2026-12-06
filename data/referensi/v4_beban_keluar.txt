@@ -1,0 +1,22 @@
+== Beban per Area Keluar (K2.S1, K1.S1, K3.S1; 30 replikasi, seed 1000+r) ==
+
+[K2.S1] area_terbuka=['Barat', 'Selatan']
+  rute tangga->keluar: {'Barat': 'Barat', 'Timur': 'Barat', 'Selatan': 'Selatan'}
+  beban tangga (org):  {'Barat': 548, 'Timur': 426, 'Selatan': 0}
+  beban keluar (org):  {'Barat': 974, 'Selatan': 0}
+  kapasitas keluar:    {'Barat': 3.4, 'Selatan': 1.58}
+  total=550.3 +- 1.9 s | rata2/org=291.5 s | antre/org=188.1 s
+
+[K1.S1] area_terbuka=['Barat']
+  rute tangga->keluar: {'Barat': 'Barat', 'Timur': 'Barat', 'Selatan': 'Barat'}
+  beban tangga (org):  {'Barat': 548, 'Timur': 426, 'Selatan': 0}
+  beban keluar (org):  {'Barat': 974}
+  kapasitas keluar:    {'Barat': 3.4}
+  total=550.3 +- 1.9 s | rata2/org=291.5 s | antre/org=188.1 s
+
+[K3.S1] area_terbuka=['Barat', 'Selatan', 'Lobi']
+  rute tangga->keluar: {'Barat': 'Barat', 'Timur': 'Lobi', 'Selatan': 'Selatan'}
+  beban tangga (org):  {'Barat': 548, 'Timur': 426, 'Selatan': 0}
+  beban keluar (org):  {'Barat': 548, 'Selatan': 0, 'Lobi': 426}
+  kapasitas keluar:    {'Barat': 3.4, 'Selatan': 1.58, 'Lobi': 4.58}
+  total=550.3 +- 1.9 s | rata2/org=282.4 s | antre/org=188.0 s

@@ -1,0 +1,31 @@
+== Penelusuran Langkah Greedy S2 & Perbandingan Daftar S3 ==
+--- Trace S2 greedy (geom=fit, maxwalk=65 m) ---
+Iter 0: est_T={'Barat': 531.79, 'Timur': 456.05, 'Selatan': 0.0} | max=531.79 | beban={'Barat': 548, 'Timur': 426, 'Selatan': 0}
+  Pindah: A301 (Barat -> Selatan, jarak=63.0 m), new_max=456.05
+Iter 1: est_T={'Barat': 453.28, 'Timur': 456.05, 'Selatan': 160.83} | max=456.05 | beban={'Barat': 457, 'Timur': 426, 'Selatan': 91}
+STOP: tidak ada pemindahan 1-kelas yang menurunkan max(est_T).
+Jarak kelas Timur ke Selatan (m): {'A303': 82.5, 'A304': 92.2, 'B304': 68.3, 'B305': 74.4, 'B204': 68.3, 'B205': 74.4}
+  Uji A303 Timur->Barat: est_T={'Barat': 532.77, 'Timur': 376.56, 'Selatan': 160.83} | max=532.77
+  Uji A304 Timur->Barat: est_T={'Barat': 532.77, 'Timur': 381.7, 'Selatan': 160.83} | max=532.77
+  Uji B304 Timur->Barat: est_T={'Barat': 506.56, 'Timur': 402.76, 'Selatan': 160.83} | max=506.56
+  Uji B305 Timur->Barat: est_T={'Barat': 506.56, 'Timur': 402.76, 'Selatan': 160.83} | max=506.56
+  Uji B204 Timur->Barat: est_T={'Barat': 506.56, 'Timur': 402.76, 'Selatan': 160.83} | max=506.56
+  Uji B205 Timur->Barat: est_T={'Barat': 506.56, 'Timur': 402.76, 'Selatan': 160.83} | max=506.56
+Penugasan akhir S2 berbeda dari terdekat: {'A301': 'Selatan'}
+
+--- Trace S2 greedy (geom=fit, maxwalk=40 m) ---
+Iter 0: est_T={'Barat': 531.79, 'Timur': 456.05, 'Selatan': 0.0} | max=531.79 | beban={'Barat': 548, 'Timur': 426, 'Selatan': 0}
+  Pindah: B303 (Barat -> Timur, jarak=36.8 m), new_max=509.34
+Iter 1: est_T={'Barat': 478.5, 'Timur': 509.34, 'Selatan': 0.0} | max=509.34 | beban={'Barat': 487, 'Timur': 487, 'Selatan': 0}
+STOP: tidak ada pemindahan 1-kelas yang menurunkan max(est_T).
+Jarak kelas Timur ke Selatan (m): {'A303': 82.5, 'A304': 92.2, 'B303': 62.2, 'B304': 68.3, 'B305': 74.4, 'B204': 68.3, 'B205': 74.4}
+  Uji A303 Timur->Barat: est_T={'Barat': 558.0, 'Timur': 429.84, 'Selatan': 0.0} | max=558.00
+  Uji B303 Timur->Barat: est_T={'Barat': 531.79, 'Timur': 456.05, 'Selatan': 0.0} | max=531.79
+  Uji B304 Timur->Barat: est_T={'Barat': 531.79, 'Timur': 456.05, 'Selatan': 0.0} | max=531.79
+  Uji B204 Timur->Barat: est_T={'Barat': 531.79, 'Timur': 456.05, 'Selatan': 0.0} | max=531.79
+Penugasan akhir S2 berbeda dari terdekat: {'B303': 'Timur'}
+
+--- Perbandingan Penugasan S3 (K2) terhadap S1 (terdekat) ---
+fit_65m: {'A301': 'Barat->Selatan', 'B301': 'Barat->Selatan', 'B302': 'Barat->Selatan', 'B303': 'Barat->Selatan', 'B304': 'Timur->Barat', 'B202': 'Barat->Selatan', 'B204': 'Timur->Barat'}
+literal_65m: {'B301': 'Barat->Selatan', 'B302': 'Barat->Selatan', 'B303': 'Barat->Selatan', 'B201': 'Barat->Selatan', 'B202': 'Barat->Selatan', 'B203': 'Barat->Selatan'}
+fit_90m: {'A301': 'Barat->Selatan', 'B301': 'Barat->Selatan', 'B302': 'Barat->Selatan', 'B303': 'Barat->Selatan', 'B304': 'Timur->Selatan', 'B204': 'Timur->Barat'}

@@ -1,0 +1,42 @@
+== Geometri v4 (graf koridor ternormalisasi); okupansi 50%; kepatuhan S2 100%; geometri fit; undakan keluar ya; lapisan batas pintu 0.0 m; batas jalan S2 65 m; 30 replikasi ==
+kapasitas (orang/s): tangga {'Barat': 1.14, 'Timur': 1.14, 'Selatan': 1.33} | area keluar {'Barat': 3.4, 'Selatan': 1.58, 'Lobi': 4.58} | panjang lintasan tangga/lantai (m) {'Barat': 12.55, 'Timur': 12.55, 'Selatan': 9.9}
+jarak kelas (pusat) -> tangga lewat pintu aktif (m):
+  A301 {'Barat': 18.4, 'Timur': 47.6, 'Selatan': 63.0} terdekat: Barat
+  A302 {'Barat': 28.1, 'Timur': 37.9, 'Selatan': 72.7} terdekat: Barat
+  A303 {'Barat': 37.9, 'Timur': 28.1, 'Selatan': 82.5} terdekat: Timur
+  A304 {'Barat': 47.6, 'Timur': 18.4, 'Selatan': 92.2} terdekat: Timur
+  B301 {'Barat': 19.6, 'Timur': 48.9, 'Selatan': 50.0} terdekat: Barat
+  B302 {'Barat': 25.7, 'Timur': 42.8, 'Selatan': 56.1} terdekat: Barat
+  B303 {'Barat': 31.8, 'Timur': 36.8, 'Selatan': 62.2} terdekat: Barat
+  B304 {'Barat': 37.8, 'Timur': 30.7, 'Selatan': 68.3} terdekat: Timur
+  B305 {'Barat': 43.9, 'Timur': 24.6, 'Selatan': 74.4} terdekat: Timur
+  B201 {'Barat': 19.6, 'Timur': 48.9, 'Selatan': 50.0} terdekat: Barat
+  B202 {'Barat': 25.7, 'Timur': 42.8, 'Selatan': 56.1} terdekat: Barat
+  B203 {'Barat': 31.8, 'Timur': 36.8, 'Selatan': 62.2} terdekat: Barat
+  B204 {'Barat': 37.8, 'Timur': 30.7, 'Selatan': 68.3} terdekat: Timur
+  B205 {'Barat': 43.9, 'Timur': 24.6, 'Selatan': 74.4} terdekat: Timur
+== Verifikasi ==
+LULUS V1 satu agen = jarak/kecepatan | 54.43 s vs 54.43 s
+LULUS V2 semua agen keluar | 974 agen
+LULUS V3 laju <= kapasitas | selisih min 0.769 s
+LULUS V4 penghuni naik, waktu tidak turun | 319 s -> 551 s
+LULUS V5 seed sama, hasil sama | 499.90 s
+LULUS V6 total ~ kedatangan awal + beban/kapasitas tangga Barat + jalan | hitungan tangan 547 s, simulasi 557 s
+skenario | total (s) +-CI | rata2 per orang (s) | rata2 antre/orang (s) | selisih vs K2.S1 (s)
+K1.S1    |   321 +- 3.3 |  184.4 |   81.0 |    +0.0 +-0.0
+K1.S2    |   317 +- 4.4 |  173.4 |   63.7 |    -3.8 +-2.0
+K2.S1    |   321 +- 3.3 |  184.4 |   81.0 |    +0.0 +-0.0
+K2.S2    |   317 +- 4.4 |  170.8 |   63.6 |    -3.8 +-2.0
+K3.S1    |   313 +- 1.8 |  175.2 |   80.8 |    -7.7 +-3.7
+K3.S2    |   284 +- 3.0 |  154.7 |   54.7 |   -37.4 +-1.5
+K1.S3    |   280 +- 3.5 |  162.5 |   42.8 |   -40.7 +-4.3
+K2.S3    |   264 +- 4.6 |  152.5 |   41.2 |   -57.5 +-3.6
+K3.S3    |   241 +- 1.8 |  146.2 |   38.8 |   -79.9 +-3.6
+K2.S1.P2 |   319 +- 2.9 |  182.4 |   81.1 |    -2.5 +-1.9
+K2.S2.P2 |   312 +- 4.5 |  168.4 |   63.2 |    -8.7 +-2.4
+K2.S3.P2 |   259 +- 4.6 |  151.2 |   41.3 |   -61.8 +-3.5
+K2.S1 beban tangga: {'Barat': 272, 'Timur': 212, 'Selatan': 0} antre rata2 (s): {'Barat': 88.0, 'Timur': 64.0, 'Selatan': 0.0}
+K2.S2 beban tangga: {'Barat': 226, 'Timur': 212, 'Selatan': 46} antre rata2 (s): {'Barat': 69.0, 'Timur': 64.0, 'Selatan': 1.0}
+K2.S3 beban tangga: {'Barat': 166, 'Timur': 152, 'Selatan': 166} antre rata2 (s): {'Barat': 42.0, 'Timur': 39.0, 'Selatan': 33.0}
+penugasan S2 (K2) yang berbeda dari terdekat: {'A301': 'Selatan'}
+penugasan S3 (K2) yang berbeda dari terdekat: {'A301': 'Selatan', 'B301': 'Selatan', 'B302': 'Selatan', 'B303': 'Selatan', 'B304': 'Barat', 'B202': 'Selatan', 'B204': 'Barat'}

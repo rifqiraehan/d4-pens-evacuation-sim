@@ -1,0 +1,4 @@
+== Perbandingan varian S3 antar-lantai (30 replikasi, seed 1000+r, K2, 1 pintu) ==
+Varian B3xx (default K2.S3: B301-B303+B202->Selatan): T_maks = 393.42 +- 4.60 s | T_mean = 218.42 s | W_mean = 107.15 s
+Varian B2xx (tukar ke Lt.2: B201-B203+B302->Selatan): T_maks = 393.85 +- 4.35 s | T_mean = 220.29 s | W_mean = 108.68 s
+Selisih berpasangan (B2xx - B3xx): +0.43 +- 0.64 s
